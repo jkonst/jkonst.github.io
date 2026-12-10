@@ -6,7 +6,7 @@ seo_title: "Experience – Yannis Konstas, Engineering Leader"
 description: "Career of Yannis Konstas: team lead at Cisco Webex (Slido), 14+ years delivering software for collaboration SaaS, financial markets and the EU public sector."
 ---
 
-<p class="exp-summary">Engineering leader with 14+ years delivering enterprise products across collaboration software, financial markets and EU public-sector programmes. Since June 2026 leading a team at Cisco Webex (Slido), owning 1:1s, performance reviews, hiring and delivery, while staying hands-on in the codebase. Aligns Engineering, Product and Design from discovery through rollout and owns architecture and delivery risk, including shipped LLM-backed product features. Executive MBA candidate at POLIMI Graduate School of Management.</p>
+<p class="exp-summary">Engineering leader with 14+ years delivering enterprise products across collaboration software, financial markets and EU public-sector programmes. Since June 2026 Team Lead at Cisco Webex (Slido), owning 1:1s, performance reviews and delivery planning, taking part in hiring as an interviewer, and staying hands-on in the codebase. Aligns Engineering, Product and Design from discovery through rollout and owns architecture and delivery risk, including shipped LLM-backed product features. Executive MBA candidate at POLIMI Graduate School of Management.</p>
 
 <h2 class="cv-section-title">Professional Experience</h2>
 
@@ -17,15 +17,17 @@ description: "Career of Yannis Konstas: team lead at Cisco Webex (Slido), 14+ ye
   <div class="exp-context">Collaboration &amp; Enterprise Software (SaaS) &mdash; webex.com | slido.com</div>
   <div class="exp-position">
     <div class="exp-meta">
-      <span class="exp-role">Staff Software Engineer &mdash; Team Lead</span>
+      <span class="exp-role">Team Lead</span>
       <span class="exp-dates">Jun 2026 &ndash; Present</span>
     </div>
     <div class="exp-body">
       <ul>
-        <li>Leads a Slido team, owning regular 1:1s, performance reviews, career growth and hiring decisions.</li>
-        <li>Owns delivery planning and execution, aligning Engineering, Product and Design from discovery through rollout.</li>
+        <li>Leads the engineers of the cross-functional product team that owns Slido's core features, working closely with Design, Product and User Research.</li>
+        <li>Owns 1:1s, performance reviews and career growth for the engineers, and takes part in hiring as an interviewer.</li>
+        <li>Onboarded and integrated engineers who joined from another Webex team.</li>
+        <li>Owns delivery planning and technical direction for the core-features roadmap, together with PM and Design.</li>
+        <li>Runs and continuously improves the team's AI-agent workflow, from Jira ticket through adversarial PR review to automated quality gates, and coaches engineers on new practices, e.g. agent harnesses, keeping a human in the loop.</li>
         <li>Led model selection for LLM features: designed an evaluation harness comparing candidate models across identical vote sessions on latency and quality, pairing LLM-as-judge scoring with structured human review, and tuned prompts against the results.</li>
-        <li>Drives the roadmap to deepen the Webex experience within Slido, targeting growth in Webex adoption against competing meeting platforms.</li>
         <li>Stays hands-on, owning the model integration layer behind internal GDPR-compliant proxies.</li>
       </ul>
     </div>
@@ -42,7 +44,7 @@ description: "Career of Yannis Konstas: team lead at Cisco Webex (Slido), 14+ ye
         <li>Reduced accessibility defects by more than 50%.</li>
         <li>Shipped LLM-backed features: AI-generated polls for new-user onboarding, and an AI categorisation poll type that groups participant votes into themes for hosts and audiences.</li>
         <li>Introduced end-to-end agent orchestration into the team's workflow, from Jira ticket through adversarial PR review to automated quality gates.</li>
-        <li>Operated as Tech Lead shadow, deputising on technical direction, mentoring and interviewing.</li>
+        <li>Deputy Tech Lead, covering technical direction, planning, cross-team coordination, mentoring and interviewing.</li>
       </ul>
     </div>
   </div>
@@ -250,6 +252,6 @@ description: "Career of Yannis Konstas: team lead at Cisco Webex (Slido), 14+ ye
   </div>
   <div class="skills-row">
     <span class="skills-label">Leadership</span>
-    <span class="skills-items">People management (1:1s, performance reviews, career growth), hiring, mentoring, roadmaps, OKRs/KPIs, agile execution, risk management, stakeholder communication</span>
+    <span class="skills-items">People management (1:1s, performance reviews, career growth), interviewing, mentoring, roadmaps, OKRs/KPIs, agile execution, risk management, stakeholder communication</span>
   </div>
 </div>
