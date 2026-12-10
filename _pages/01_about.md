@@ -7,7 +7,7 @@ description: "Yannis Konstas: Engineering Leader with 14+ years in enterprise so
 ---
 
 <div class="home-intro">
-  <p class="positioning-statement">Engineering leader with 14+ years delivering enterprise software across collaboration SaaS, financial markets, and EU public-sector programmes. Currently Team Lead at Cisco Webex (Slido), leading the engineers of the team that owns Slido's core features.</p>
+  <p class="positioning-statement">Engineering leader with 14+ years delivering enterprise software across collaboration SaaS, financial markets, and EU public-sector programmes. Currently Team Lead at Cisco Webex (<a href="https://www.slido.com">Slido</a>), leading the engineers of the team that owns Slido's core features.</p>
 
   <p>I work at the intersection of technical depth and delivery leadership — close enough to the code to give credible direction, experienced enough to align cross-functional teams, manage stakeholders, and own architecture and delivery risk end to end.</p>
 
