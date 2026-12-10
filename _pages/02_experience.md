@@ -14,7 +14,7 @@ description: "Career of Yannis Konstas: team lead at Cisco Webex (Slido), 14+ ye
   <div class="exp-meta">
     <span class="exp-company">Cisco Systems, Inc. &mdash; Webex (Slido) &mdash; Athens, Greece</span>
   </div>
-  <div class="exp-context">Collaboration &amp; Enterprise Software (SaaS) &mdash; webex.com | slido.com</div>
+  <div class="exp-context">Collaboration &amp; Enterprise Software (SaaS) &mdash; <a href="https://www.webex.com">webex.com</a> | <a href="https://www.slido.com">slido.com</a></div>
   <div class="exp-position">
     <div class="exp-meta">
       <span class="exp-role">Team Lead</span>
